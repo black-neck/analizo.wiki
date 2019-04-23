@@ -7,7 +7,7 @@
 Para essa sprint foram planejadas as seguintes histórias técnicas:
 
 |Issue|Nome|Responsável|Status|
-|-----|----|------|-----|
+|-----|----|------|-------|
 |#4|[Add archlinux installation at development-setup.sh](https://github.com/black-neck/analizo/issues/4)| Rodrigo Oliveira | Fechada :heavy_check_mark: |
 |#3|[Fix development-setup.sh on Ubuntu like systems.](https://github.com/black-neck/analizo/issues/3)| Pablo Diego | Aberta :x:|
 |#2|[Fix development-setup.sh on Mac OS](https://github.com/black-neck/analizo/issues/2)|Leonardo Sagmeister | Aberta :x: |
