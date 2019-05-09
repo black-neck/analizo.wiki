@@ -5,8 +5,8 @@ Para essa sprint foram planejadas as seguintes histórias técnicas:
 
 |Issue|Nome|Responsável| 
 |-----|----|------|
-||| Hugo Neves |
-||| Augusto Vilarins |
-||| Rodrigo Oliveira |
-||| Pablo Diego |
+|#149|[Debian Package](https://github.com/analizo/analizo/issues/149)| Hugo Neves |
+|#12|[Comment Lines](https://github.com/analizo/analizo/issues/12)| Augusto Vilarins |
+|#152|[C Macro counting as Method](https://github.com/analizo/analizo/issues/152)| Rodrigo Oliveira |
+|#154|[Graph --module bug on Java inner classes](https://github.com/analizo/analizo/issues/154)| Pablo Diego |
 ||| Leonardo Sagmeister |
