@@ -15,4 +15,4 @@ Para essa sprint foram planejadas as seguintes histórias técnicas:
 **Total de pontos concluidos** = **8**
 
 >## 1.2. Quadro de Conhecimento 
-![Imgur](https://i.imgur.com/T8Yl1Mv.png)
+![Imgur](https://i.imgur.com/VDqMN0I.png)
