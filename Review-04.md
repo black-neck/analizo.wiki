@@ -7,12 +7,12 @@ Para essa sprint foram planejadas as seguintes histórias técnicas:
 |-----|----|------|-----|
 |#149|[Debian Package](https://github.com/analizo/analizo/issues/149)| Hugo Neves |Fechada :heavy_check_mark:|
 |#12|[Comment Lines](https://github.com/analizo/analizo/issues/12)| Augusto Vilarins |Aberta :x:|
-|#152|[C Macro counting as Method](https://github.com/analizo/analizo/issues/152)| Rodrigo Oliveira |Aberta :x:|
+|#152|[C Macro counting as Method](https://github.com/analizo/analizo/issues/152)| Rodrigo Oliveira |Fechada :heavy_check_mark:|
 |#154|[Graph --module bug on Java inner classes](https://github.com/analizo/analizo/issues/154)| Pablo Diego |Fechada :heavy_check_mark:|
-|#147|[Metrics Incorrrect](https://github.com/analizo/analizo/issues/147)| Leonardo Sagmeister |Fechada :heavy_check_mark:|
 
-**Total de pontos** = **13**
-**Total de pontos concluidos** = **8**
+
+**Total de pontos** = **23**
+**Total de pontos concluidos** = **15**
 
 >## 1.2. Quadro de Conhecimento 
 ![Imgur](https://i.imgur.com/VDqMN0I.png)
