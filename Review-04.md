@@ -6,7 +6,7 @@ Para essa sprint foram planejadas as seguintes histórias técnicas:
 |Issue|Nome|Responsável|Status|
 |-----|----|------|-----|
 |#149|[Debian Package](https://github.com/analizo/analizo/issues/149)| Hugo Neves |Fechada :heavy_check_mark:|
-|#12|[Comment Lines](https://github.com/analizo/analizo/issues/12)| Augusto Vilarins |Aberta :x:|
+|#12|[Comment Lines - Doxyparse](https://github.com/analizo/analizo/issues/10)| Augusto Vilarins e Leonardo Seigmeister |Aberta :x:|
 |#152|[C Macro counting as Method](https://github.com/analizo/analizo/issues/152)| Rodrigo Oliveira |Fechada :heavy_check_mark:|
 |#154|[Graph --module bug on Java inner classes](https://github.com/analizo/analizo/issues/154)| Pablo Diego |Fechada :heavy_check_mark:|
 
